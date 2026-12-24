@@ -1,58 +1,43 @@
-<h1 align="center">Hi 👋, I'm KOTA VENKATESH</h1>
+# Hi, I'm Venkatesh Kota 👋
 
-<h3 align="center">
-Full Stack Developer with expertise in MERN stack. I'm passionate about creating efficient, user-centric web applications and exploring machine learning concepts.
-</h3>
+**Software Development Engineer at Trizen Ventures**  
+Full-Stack Engineering · React Native · Applied AI & Automation
 
-<!-- Icons in ONE LINE (IMPORTANT) -->
-<p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" />
-</p>
-
-<img src="https://img.freepik.com/free-photo/3d-rendering-kid-playing-digital-game_23-2150898496.jpg" width="400px" align="right" />
+[LinkedIn](https://www.linkedin.com/in/kota-venkatesh-/) · [Email](mailto:kotavenkatesh2822@gmail.com) · [Repositories](https://github.com/venky4648?tab=repositories)
 
 ---
 
-## 🚀 About Me
-- 🎓 B.Tech in Artificial Intelligence and Machine Learning (2021-2025)  
-- 💻 Full Stack Developer (MERN + Python)  
-- 🌱 Exploring Machine Learning & Advanced Web Development  
-- 👨‍🏫 Former MERN Stack Teaching Assistant  
-- 👨‍💻 Projects: https://www.linkedin.com/in/kota-venkatesh-/  
-- 💬 Ask me about React, HTML, CSS, JavaScript, MongoDB, NodeJS, Express  
-- 📫 Email: kotavenkatesh2822@gmail.com  
+## About me
 
----
+I'm a software engineer with hands-on experience building web and mobile applications, REST APIs, CRM workflows and AI-powered tools. I enjoy translating real business requirements into maintainable software, integrating services and improving application reliability.
 
-## 🌐 Connect with me
-<p align="left">
-<a href="https://linkedin.com/in/kota-venkatesh" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="30" />
-</a>
-</p>
+- **Education:** B.Tech in Computer Science Engineering (AI & ML), 2021–2025
+- **Current focus:** Full-stack applications, Android development with React Native, backend integrations and intelligent automation
+- **Background:** Former MERN stack teaching assistant; passionate about applied machine learning and continued learning
 
----
+## Technical toolkit
 
-## 🛠️ Languages and Tools
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-<img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40"/>
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
-<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40"/>
-</p>
+| Area | Technologies |
+| --- | --- |
+| Web & mobile | React.js, React Native, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
+| Backend & APIs | Node.js, Express.js, Python, FastAPI, REST APIs, Socket.IO |
+| Databases | MongoDB, PostgreSQL, MySQL |
+| Applied AI | PyTorch, scikit-learn, computer vision, Generative AI, RAG |
+| Engineering & deployment | Git, Docker, Firebase, FCM, CapRover |
 
----
+## Selected public projects
 
+| Project | What it demonstrates |
+| --- | --- |
+| [RAG Backend](https://github.com/venky4648/rag-backend) | Document processing, embeddings, retrieval and REST API design |
+| [Road Accident Risk Predictor](https://github.com/venky4648/road-accident-risk-predictor) | Machine learning workflow, model evaluation and Streamlit interface |
+| [Employee Management System](https://github.com/venky4648/Employee-Management-System) | Full-stack CRUD application and database-backed workflows |
+| [React Native Learning](https://github.com/venky4648/react-native-learning) | Mobile development practice and TypeScript |
+| [Personal Portfolio](https://github.com/venky4648/venkatesh-kota-portfolio) | Frontend development and professional portfolio |
+
+## Let's connect
+
+I welcome conversations about software engineering, full-stack and mobile development, AI applications, technical collaboration and professional opportunities.
+
+- [LinkedIn](https://www.linkedin.com/in/kota-venkatesh-/)
+- [Email me](mailto:kotavenkatesh2822@gmail.com)

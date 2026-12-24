@@ -3,7 +3,7 @@
 **Software Development Engineer at Trizen Ventures**  
 Full-Stack Engineering · React Native · Applied AI & Automation
 
-[LinkedIn](https://www.linkedin.com/in/kota-venkatesh-/) · [Email](mailto:kotavenkatesh2822@gmail.com) · [Repositories](https://github.com/venky4648?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/kota-venkatesh7893/) · [Email](mailto:kotavenkatesh2822@gmail.com) · [Repositories](https://github.com/venky4648?tab=repositories)
 
 ---
 
@@ -39,5 +39,5 @@ I'm a software engineer with hands-on experience building web and mobile applica
 
 I welcome conversations about software engineering, full-stack and mobile development, AI applications, technical collaboration and professional opportunities.
 
-- [LinkedIn](https://www.linkedin.com/in/kota-venkatesh-/)
+- [LinkedIn](https://www.linkedin.com/in/kota-venkatesh7893/)
 - [Email me](mailto:kotavenkatesh2822@gmail.com)
